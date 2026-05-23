@@ -1,0 +1,33 @@
+<!DOCTYPE html><html><head><style>
+body{background:#0d1117;color:#e6edf3;font-family:'SF Mono',monospace;padding:40px;margin:0}
+h2{color:#58a6ff;text-align:center}
+.arch{display:grid;grid-template-columns:1fr 1fr 1fr 1fr;gap:15px;margin-top:30px}
+.box{background:#161b22;border:1px solid #30363d;border-radius:12px;padding:18px;text-align:center}
+.box h3{color:#58a6ff;font-size:0.95rem;margin:0 0 8px}
+.box ul{list-style:none;padding:0;text-align:left;font-size:0.8rem;color:#8b949e}
+.box ul li{padding:3px 0}
+.box ul li::before{content:"→ ";color:#58a6ff}
+.center-box{background:linear-gradient(135deg,#1f6feb22,#161b22);border:2px solid #58a6ff;border-radius:12px;padding:25px;text-align:center;grid-column:1/-1}
+.flow{display:flex;align-items:center;justify-content:center;gap:8px;margin-top:12px;flex-wrap:wrap}
+.step{background:#161b22;border:1px solid #30363d;border-radius:8px;padding:8px 16px;font-size:0.85rem}
+.arr{color:#3fb950;font-size:1.1rem}
+</style></head><body>
+<h2>🏗️ MiMo DocuForge Architecture</h2>
+<div class="arch">
+<div class="box"><h3>🔍 Scanner</h3><ul><li>AST Parser</li><li>File Walker</li><li>Dependency Detector</li><li>Structure Builder</li><li>LOC Counter</li></ul></div>
+<div class="box"><h3>🤖 MiMo Generator</h3><ul><li>API Reference</li><li>Architecture Doc</li><li>README Builder</li><li>Module Docs</li><li>Tutorial Writer</li></ul></div>
+<div class="box"><h3>📝 Formatter</h3><ul><li>Markdown Output</li><li>Sidebar/TOC</li><li>Code Highlighting</li><li>Table Generation</li><li>Cross-References</li></ul></div>
+<div class="box"><h3>🌐 Publisher</h3><ul><li>Static Site</li><li>Search Index</li><li>Github Pages</li><li>Vercel Deploy</li><li>Dark Theme</li></ul></div>
+</div>
+<div class="center-box">
+<h3 style="color:#58a6ff">🔄 Pipeline</h3>
+<div class="flow">
+<div class="step">Scan Codebase</div><span class="arr">→</span>
+<div class="step">Extract AST</div><span class="arr">→</span>
+<div class="step" style="border-color:#58a6ff">MiMo Generate</div><span class="arr">→</span>
+<div class="step">Format MD</div><span class="arr">→</span>
+<div class="step">Build Site</div><span class="arr">→</span>
+<div class="step">Deploy</div>
+</div>
+</div>
+</body></html>

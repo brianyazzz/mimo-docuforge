@@ -1,0 +1,27 @@
+<!DOCTYPE html><html><head><style>
+body{background:#0d1117;color:#e6edf3;font-family:'SF Mono',monospace;padding:40px;margin:0}
+h2{color:#58a6ff;text-align:center}
+.table{width:100%;border-collapse:collapse;margin-top:25px}
+.table th{background:#161b22;color:#58a6ff;padding:10px;text-align:left;border-bottom:2px solid #30363d}
+.table td{padding:8px 10px;border-bottom:1px solid #21262d}
+.total{color:#3fb950;font-weight:bold}.warn{color:#d29922}.danger{color:#f85149}
+.card{background:#161b22;border:1px solid #30363d;border-radius:12px;padding:25px;margin-top:25px;text-align:center}
+.big{font-size:2.8rem;font-weight:bold;color:#f85149}
+</style></head><body>
+<h2>📊 Token Usage — MiMo DocuForge (22 Enterprise Clients)</h2>
+<table class="table">
+<tr><th>Operation</th><th>Tokens/Project</th><th>Projects/Day</th><th>Daily</th><th>Monthly</th></tr>
+<tr><td>File Scan & Parse</td><td>2,000</td><td>100</td><td>200K</td><td>6M</td></tr>
+<tr><td>API Reference</td><td>8,000</td><td>100</td><td>800K</td><td class="warn">24M</td></tr>
+<tr><td>Architecture Doc</td><td>6,000</td><td>100</td><td>600K</td><td>18M</td></tr>
+<tr><td>README Generation</td><td>5,000</td><td>100</td><td>500K</td><td>15M</td></tr>
+<tr><td>Module Docs (10/file)</td><td>30,000</td><td>100</td><td>3M</td><td class="warn">90M</td></tr>
+<tr><td>Tutorial + Migration</td><td>18,000</td><td>50</td><td>900K</td><td>27M</td></tr>
+<tr><td class="total">TOTAL (per client)</td><td></td><td></td><td class="total">6.1M</td><td class="danger">183M</td></tr>
+<tr><td class="total">TOTAL (22 clients)</td><td></td><td></td><td class="total">134M</td><td class="danger">1,440M</td></tr>
+</table>
+<div class="card">
+<div class="big">1.44B tokens/month</div>
+<p style="color:#8b949e;margin-top:8px">Requires Max Plan — Standard (200M) is 7.2x insufficient</p>
+</div>
+</body></html>

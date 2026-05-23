@@ -1,0 +1,23 @@
+mimo:
+  api_key: "${MIMO_API_KEY}"
+  base_url: "https://api.mimo.xiaomi.com/v1"
+  model: "mimo-v2.5-pro"
+  max_tokens: 8192
+  temperature: 0.2
+  requests_per_minute: 60
+
+scanner:
+  max_file_size_kb: 500
+
+generator:
+  doc_types:
+    - api_reference
+    - architecture
+    - readme
+    - module_doc
+  include_examples: true
+  max_context_files: 50
+
+output:
+  format: markdown
+  output_dir: "./docs"
